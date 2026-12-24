@@ -1,0 +1,9 @@
+title: RSC first load
+
+payload start   Make RSC payload | after matching the route
+html    active  Produce HTML | with Client Components
+show    active  Show the HTML | immediately
+tree    active  Rebuild the tree | from the payload
+hydrate success Hydrate | Client Components
+
+payload -> html -> show -> tree -> hydrate

@@ -1,0 +1,10 @@
+title: Component order in one segment
+
+layout   active   layout
+template active   template
+error    failure  error boundary
+loading  waiting  loading | Suspense
+missing  neutral  not-found
+page     success  page
+
+layout -> template -> error -> loading -> missing -> page

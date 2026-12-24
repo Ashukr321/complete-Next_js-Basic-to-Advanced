@@ -1,0 +1,9 @@
+title: From request to page
+
+request start   Request | reaches the server or a CDN
+match   active  Match the URL | to a folder in app/
+run     active  Run Server Components | HTML plus RSC payload
+show    active  Show the HTML | at once
+js      success Load JavaScript | interactive parts only
+
+request -> match -> run -> show -> js

@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+    color-scheme: light;
+    --background: #ffffff;
+    --foreground: #171717;
+    --muted: #5c5c5c;
+    --card: #fafafa;
+    --sidebar: #fafafa;
+    --hover: #ededed;
+    --border: #e3e3e3;
+    --accent: #0f766e;
+}
+
+.dark {
+    color-scheme: dark;
+    --background: #0a0a0a;
+    --foreground: #fafafa;
+    --muted: #a1a1a1;
+    --card: #171717;
+    --sidebar: #171717;
+    --hover: #262626;
+    --border: #292929;
+    --accent: #2dd4bf;
+}
+
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-muted: var(--muted);
+    --color-card: var(--card);
+    --color-sidebar: var(--sidebar);
+    --color-hover: var(--hover);
+    --color-border: var(--border);
+    --color-accent: var(--accent);
+}
+
+@layer base {
+    body {
+        background: var(--background);
+        color: var(--foreground);
+    }
+
+    button:not(:disabled) {
+        cursor: pointer;
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition-duration: 0.01ms !important;
+    }
+}

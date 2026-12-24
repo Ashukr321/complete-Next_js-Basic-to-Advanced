@@ -1,0 +1,9 @@
+title: Navigating with Link
+
+view     start   Link enters viewport
+prefetch active  Prefetch the route | in the background
+click    active  Click
+fetch    active  Fetch segments | only those that changed
+keep     success Layouts stay mounted | state is kept
+
+view -> prefetch -> click -> fetch -> keep
