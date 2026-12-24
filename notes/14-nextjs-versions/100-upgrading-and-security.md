@@ -73,4 +73,4 @@ Do not rely on middleware alone. Check permission again where data is read or ch
 
 ---
 
-[← Latest Features: 16.3 to 16.5 and Next.js 17](99-latest-features.md) · [Section](README.md)
+[← Latest Features: 16.3 to 16.5 and Next.js 17](99-latest-features.md) · [Section](README.md) · [Go Support in Next.js →](../15-go-in-nextjs/101-go-support.md)

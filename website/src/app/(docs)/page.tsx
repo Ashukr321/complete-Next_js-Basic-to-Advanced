@@ -35,7 +35,7 @@ export default function Home() {
                         type="image/svg+xml"
                         data={assetUrl(`diagrams/mind-map-${theme}.svg`)}
                         aria-label="Mind map of all sections"
-                        className={`mx-auto aspect-960/540 w-full max-w-[1200px] min-w-[860px] ${theme === "light" ? "dark:hidden" : "hidden dark:block"}`}
+                        className={`mx-auto aspect-960/614 w-full max-w-[1200px] min-w-[860px] ${theme === "light" ? "dark:hidden" : "hidden dark:block"}`}
                     />
                 ))}
             </div>
