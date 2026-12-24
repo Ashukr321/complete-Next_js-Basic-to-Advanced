@@ -1,4 +1,4 @@
-
+![Logo](https://i.pinimg.com/originals/4a/2b/e7/4a2be73b1e2efb44355436c40bf496dd.png)
 # Complete Next Js Basic To Advanced 🚀 🔥
 
 Next.js 15 study notes, from the first page to deployment, with a website to read them. Each note explains one topic with code, interview questions with answers and a practice use case.
