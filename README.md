@@ -42,13 +42,34 @@ npm run dev
 
 Open http://localhost:3000. The site has search, dark and light themes, and page zoom. For tests, Docker and Vercel, see the [website README](website/README.md).
 
-## What is in this repo
+## Files and folders
 
-| Folder | Contents |
+| Path | What it holds |
 |---|---|
-| [`notes/`](notes/README.md) | The notes, in Markdown |
-| [`website/`](website/README.md) | The Next.js site that shows the notes |
-| [`diagrams/`](diagrams) | Text sources and build script for the diagrams |
+| [`notes/`](notes/README.md) | 100 notes in 14 numbered folders, each folder with its own index |
+| [`notes/diagrams/`](notes/diagrams) | Light and dark SVG of each diagram, and Archify's licence files |
+| [`diagrams/`](diagrams) | Text source of 10 flow diagrams and the mind map |
+| [`diagrams/build.mjs`](diagrams/build.mjs) | Turns those sources into the SVGs |
+| [`website/src/app/`](website/src/app) | Pages, layouts, error pages, sitemap and the route that serves note images |
+| [`website/src/components/`](website/src/components) | Navbar, sidebar, search, theme toggle, page zoom and Markdown |
+| [`website/src/lib/`](website/src/lib) | Reads the notes and holds the site settings |
+| [`website/src/tests/unit/`](website/src/tests/unit) | Tests for the notes, diagrams and page zoom |
+| [`website/public/`](website/public) | App icons and the offline service worker |
+| [`website/Dockerfile`](website/Dockerfile), [`docker-compose.yml`](website/docker-compose.yml) | Run the site in Docker |
+
+## What changed (December 2026)
+
+| Change | Files or folders | Details |
+|---|---|---|
+| Added | `notes/` | Notes for all 92 lectures, plus section 14 on Next.js versions |
+| Added | `website/` | Next.js 16 site with search, themes, offline support and page zoom |
+| Added | `diagrams/`, `notes/diagrams/` | Flow diagrams and a clickable mind map |
+| Updated | `README.md` | Rewritten for the new structure |
+| Removed | `chapter1/` to `chapter7/` | Old practice projects, replaced by the notes |
+| Removed | `cookies/`, `myapp1/`, `rendering1/`, `renderingdemo/`, `routehandler/`, `routehandlerdemo/`, `shadcnapp/` | Old practice projects, replaced by the notes |
+| Removed | `.gitignore` in the root | `website/` has its own |
+
+The removed files are still in the Git history.
 
 ## Author
 
