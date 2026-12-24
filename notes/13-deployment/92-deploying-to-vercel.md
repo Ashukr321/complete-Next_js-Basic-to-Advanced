@@ -63,4 +63,4 @@ Everything that needs a server: Server Actions, middleware, dynamic rendering, I
 
 ---
 
-[← Customizing Clerk Components](../12-authentication-with-clerk/91-customizing-clerk-components.md) · [Section](README.md)
+[← Customizing Clerk Components](../12-authentication-with-clerk/91-customizing-clerk-components.md) · [Section](README.md) · [Next.js Version History →](../14-nextjs-versions/93-version-history.md)

@@ -44,9 +44,19 @@ export default function NewProductPage() {
 }
 ```
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../diagrams/form-server-action-dark.svg">
+  <img src="../diagrams/form-server-action-light.svg" alt="Flow of a form submitted to a Server Action" width="989">
+</picture>
+
+<details>
+<summary>Text version</summary>
+
 1. The user submits, and the browser sends the fields.
 2. The function runs on the server with a `FormData` object.
 3. The data is saved, the cached page is refreshed and the user is redirected.
+
+</details>
 
 - Inputs need a `name`, or their values are not sent.
 - `formData.get()` returns a string, a `File` or `null`. Convert numbers yourself.

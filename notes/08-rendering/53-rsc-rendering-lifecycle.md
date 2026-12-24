@@ -11,16 +11,38 @@ What happens between the request and the interactive page. The **RSC payload** i
 ## How it works
 
 **First load**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../diagrams/rsc-first-load-dark.svg">
+  <img src="../diagrams/rsc-first-load-light.svg" alt="Flow of the first load with React Server Components" width="942">
+</picture>
+
+<details>
+<summary>Text version</summary>
+
 1. Next.js matches the route and React renders Server Components into the RSC payload.
 2. Next.js uses the payload and Client Components to produce HTML.
 3. The browser shows the HTML immediately.
 4. React uses the payload to rebuild the component tree.
 5. Client Components hydrate.
 
+</details>
+
 **Later navigation**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../diagrams/rsc-later-navigation-dark.svg">
+  <img src="../diagrams/rsc-later-navigation-light.svg" alt="Flow of a later navigation with React Server Components" width="662">
+</picture>
+
+<details>
+<summary>Text version</summary>
+
 1. The browser requests only the RSC payload of the changed segments, with no HTML.
 2. React merges it into the current page.
 3. Client state in the unchanged parts survives.
+
+</details>
 
 ## Interview questions
 

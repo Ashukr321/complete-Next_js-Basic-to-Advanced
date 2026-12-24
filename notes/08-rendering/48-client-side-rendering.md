@@ -17,10 +17,20 @@ The model of a plain React single-page app. The server sends an almost empty pag
 </body>
 ```
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../diagrams/client-side-rendering-dark.svg">
+  <img src="../diagrams/client-side-rendering-light.svg" alt="Flow of client-side rendering" width="780">
+</picture>
+
+<details>
+<summary>Text version</summary>
+
 1. Browser receives the empty HTML.
 2. It downloads and runs the bundle.
 3. React renders, and effects start fetching data.
 4. Data arrives and the real content appears.
+
+</details>
 
 | Advantages | Disadvantages |
 |---|---|

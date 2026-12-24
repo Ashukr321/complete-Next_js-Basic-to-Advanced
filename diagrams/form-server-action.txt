@@ -1,0 +1,9 @@
+title: Submitting a form to a Server Action
+
+submit   start   User submits | browser sends the fields
+run      active  Run on the server | with a FormData object
+save     active  Save the data
+refresh  active  Refresh cached page
+redirect success Redirect the user
+
+submit -> run -> save -> refresh -> redirect

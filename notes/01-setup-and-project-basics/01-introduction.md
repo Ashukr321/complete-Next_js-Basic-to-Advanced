@@ -18,10 +18,20 @@ Next.js is a **React framework**. React only gives you components and state. To 
 
 ## How it works
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../diagrams/request-to-page-dark.svg">
+  <img src="../diagrams/request-to-page-light.svg" alt="Flow from a request to an interactive page" width="1012">
+</picture>
+
+<details>
+<summary>Text version</summary>
+
 1. A request reaches the Next.js server (or a CDN).
 2. Next.js matches the URL to a folder in `app/`.
 3. Server Components run and produce HTML plus a data format called the RSC payload.
 4. The browser shows the HTML at once, then loads JavaScript only for the interactive parts.
+
+</details>
 
 ## Interview questions
 

@@ -1,0 +1,8 @@
+title: Client-side rendering
+
+html   start   Receive empty HTML
+bundle active  Run the bundle | after downloading it
+render active  React renders | effects start fetching
+data   success Data arrives | real content appears
+
+html -> bundle -> render -> data

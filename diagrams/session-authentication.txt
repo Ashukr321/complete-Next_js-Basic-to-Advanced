@@ -1,0 +1,8 @@
+title: Authentication with a session
+
+identity start    Prove identity
+session  active   Create a session | set an httpOnly cookie
+verify   active   Verify the cookie | on each request
+check    decision Check permission | before sensitive operations
+
+identity -> session -> verify -> check

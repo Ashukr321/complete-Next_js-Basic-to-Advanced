@@ -1,0 +1,16 @@
+title: Next.js 15 Notes
+
+01-setup-and-project-basics         Setup and Project Basics | Lectures 1-4
+02-routing-fundamentals             Routing Fundamentals | Lectures 5-13
+03-layouts-and-metadata             Layouts and Metadata | Lectures 14-18
+04-navigation                       Navigation | Lectures 19-22
+05-special-files                    Special Files | Lectures 23-29
+06-advanced-routing                 Advanced Routing | Lectures 30-34
+07-route-handlers-and-middleware    Route Handlers and Middleware | Lectures 35-46
+08-rendering                        Rendering | Lectures 47-58
+09-server-and-client-composition    Server and Client Composition | Lectures 59-65
+10-data-fetching                    Data Fetching | Lectures 66-72
+11-server-actions-and-forms         Server Actions and Forms | Lectures 73-82
+12-authentication-with-clerk        Authentication with Clerk | Lectures 83-91
+13-deployment                       Deployment | Lecture 92
+14-nextjs-versions                  Next.js Versions | Notes 93-100 (extra)

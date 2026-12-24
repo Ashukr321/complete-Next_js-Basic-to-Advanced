@@ -10,10 +10,20 @@ The server runs the components and sends complete HTML. The user sees content be
 
 ## How it works
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../diagrams/server-side-rendering-dark.svg">
+  <img src="../diagrams/server-side-rendering-light.svg" alt="Flow of server-side rendering" width="817">
+</picture>
+
+<details>
+<summary>Text version</summary>
+
 1. The server fetches data and renders HTML.
 2. The browser shows it: visible but not interactive.
 3. JavaScript downloads.
 4. **Hydration:** React runs the components again in the browser, matches them to the existing HTML and attaches event handlers.
+
+</details>
 
 SSR in the broad sense includes two timings: static generation at build time and rendering on each request.
 

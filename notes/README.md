@@ -1,6 +1,6 @@
 # Next.js 15 notes
 
-One note for each of the 92 lectures in the [Codevolution playlist](https://www.youtube.com/playlist?list=PLC3y8-rFHvwhIEc4I4YsRz5C7GOBnxSJY). Each note has an explanation, how it works, interview questions with answers, and a practice use case.
+One note for each of the 92 lectures in the [Codevolution playlist](https://www.youtube.com/playlist?list=PLC3y8-rFHvwhIEc4I4YsRz5C7GOBnxSJY). Each note has an explanation, how it works, interview questions with answers, and a practice use case. Section 14 is an extra on Next.js versions and the newest features.
 
 ## Where to start
 
@@ -39,6 +39,11 @@ One note for each of the 92 lectures in the [Codevolution playlist](https://www.
 
 ## All sections
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="diagrams/mind-map-dark.svg">
+  <img src="diagrams/mind-map-light.svg" alt="Mind map of all sections; the table below links to each one" width="960">
+</picture>
+
 | # | Section | Lectures |
 |---|---|---|
 | 1 | [Setup and project basics](01-setup-and-project-basics/README.md) | 1–4 |
@@ -54,6 +59,7 @@ One note for each of the 92 lectures in the [Codevolution playlist](https://www.
 | 11 | [Server Actions and forms](11-server-actions-and-forms/README.md) | 73–82 |
 | 12 | [Authentication with Clerk](12-authentication-with-clerk/README.md) | 83–91 |
 | 13 | [Deployment](13-deployment/README.md) | 92 |
+| 14 | [Next.js versions and features](14-nextjs-versions/README.md) | 93–100 (extra) |
 
 ## If you install Next.js 16
 
@@ -69,3 +75,5 @@ One note for each of the 92 lectures in the [Codevolution playlist](https://www.
 ## About these notes
 
 Topics, order, priorities and the "Remember" lines come from the lecture checklist PDF. The explanations, code, questions and use cases were added from Next.js knowledge, not from the video transcripts. Code samples are for study: helpers such as `getProduct()`, `db` and `requireAdmin()` stand for your own functions.
+
+Diagrams are made with [Archify](https://github.com/tt-a1i/archify) by tt-a1i (Apache-2.0; see `LICENSE` and `NOTICE` in `notes/diagrams`). Their sources and build script are in the `diagrams` folder at the root of the repository.

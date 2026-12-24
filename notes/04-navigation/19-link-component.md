@@ -18,9 +18,19 @@ import Link from "next/link";
 <Link href="/login" replace>Log in</Link>
 ```
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../diagrams/link-navigation-dark.svg">
+  <img src="../diagrams/link-navigation-light.svg" alt="Flow of a navigation with Link" width="1000">
+</picture>
+
+<details>
+<summary>Text version</summary>
+
 1. When the link enters the viewport, Next.js **prefetches** the route in the background (production only).
 2. On click, it fetches only the segments that changed, not a new HTML document.
 3. Shared layouts stay mounted, so state is kept.
+
+</details>
 
 | Prop | Effect |
 |---|---|

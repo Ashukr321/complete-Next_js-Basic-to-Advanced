@@ -1,0 +1,8 @@
+title: Server-side rendering
+
+server  start   Server renders HTML | after fetching data
+show    active  Browser shows it | not interactive yet
+js      active  JavaScript downloads
+hydrate success Hydration | attaches event handlers
+
+server -> show -> js -> hydrate

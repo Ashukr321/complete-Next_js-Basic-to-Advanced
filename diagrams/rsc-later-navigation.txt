@@ -1,0 +1,7 @@
+title: RSC later navigation
+
+request start   Request RSC payload | changed segments, no HTML
+merge   active  Merge into the page
+state   success Client state survives | in the unchanged parts
+
+request -> merge -> state

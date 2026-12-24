@@ -1,0 +1,8 @@
+title: Optimistic update
+
+value   start   Optimistic value | while the action runs
+fresh   success New products | from revalidation
+old     failure Old list appears | tell the user why
+
+value -> fresh: on success
+value -> old: on failure

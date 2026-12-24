@@ -30,9 +30,19 @@ export default function DashboardError({
 
 Component order in one segment:
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../diagrams/component-order-dark.svg">
+  <img src="../diagrams/component-order-light.svg" alt="Component order in one segment, from layout to page" width="1081">
+</picture>
+
+<details>
+<summary>Text version</summary>
+
 ```text
 layout → template → error boundary → loading (Suspense) → not-found → page
 ```
+
+</details>
 
 So `error.tsx` catches errors from the page and everything below it, but not from the layout above it.
 

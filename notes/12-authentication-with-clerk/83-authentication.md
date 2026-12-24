@@ -16,10 +16,20 @@ Three separate ideas that are often mixed up:
 
 ## How it works
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../diagrams/session-authentication-dark.svg">
+  <img src="../diagrams/session-authentication-light.svg" alt="Flow of authentication with a session" width="810">
+</picture>
+
+<details>
+<summary>Text version</summary>
+
 1. The user proves their identity.
 2. The server creates a session and sets an `httpOnly` cookie.
 3. Each request includes the cookie, and the server verifies it.
 4. Before each sensitive operation, the server checks permission.
+
+</details>
 
 | Session type | Advantage | Disadvantage |
 |---|---|---|

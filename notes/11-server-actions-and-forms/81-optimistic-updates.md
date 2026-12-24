@@ -43,9 +43,19 @@ export function ProductList({ products }: { products: Product[] }) {
 }
 ```
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../diagrams/optimistic-update-dark.svg">
+  <img src="../diagrams/optimistic-update-light.svg" alt="Flow of an optimistic update, on success and on failure" width="472">
+</picture>
+
+<details>
+<summary>Text version</summary>
+
 1. The optimistic value is shown while the action runs.
 2. On success, revalidation delivers the new `products`.
 3. On failure, the old list appears again. Tell the user why.
+
+</details>
 
 **Watch out:** call the update function inside an action or `startTransition`, or React shows a warning and the value disappears at once.
 
