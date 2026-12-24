@@ -40,7 +40,7 @@ What arrived most recently, as of 24 December 2026. This is the part of these no
 | `next upgrade --ci` | Not labelled | A scheduled workflow that opens upgrade pull requests |
 | Cache reuse across deployments | Not labelled | For `"use cache: remote"` when code is unchanged |
 | Request Insights | Behind a flag | Inspect recent requests in development |
-| Route Handlers in Go | Experimental | `route.go` files |
+| Go support | Experimental | `route.go` and `proxy.go` files; see [section 15](../15-go-in-nextjs/README.md) |
 
 "Not labelled" means that the release post gives no stability status. Read the documentation before using it in production.
 

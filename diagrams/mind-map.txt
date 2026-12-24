@@ -14,3 +14,4 @@ title: Next.js 15 Notes
 12-authentication-with-clerk        Authentication with Clerk | Lectures 83-91
 13-deployment                       Deployment | Lecture 92
 14-nextjs-versions                  Next.js Versions | Notes 93-100 (extra)
+15-go-in-nextjs                     Go in Next.js | Notes 101-105 (extra)

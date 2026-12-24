@@ -1,6 +1,6 @@
 # Next.js 15 notes
 
-One note for each of the 92 lectures in the [Codevolution playlist](https://www.youtube.com/playlist?list=PLC3y8-rFHvwhIEc4I4YsRz5C7GOBnxSJY). Each note has an explanation, how it works, interview questions with answers, and a practice use case. Section 14 is an extra on Next.js versions and the newest features.
+One note for each of the 92 lectures in the [Codevolution playlist](https://www.youtube.com/playlist?list=PLC3y8-rFHvwhIEc4I4YsRz5C7GOBnxSJY). Each note has an explanation, how it works, interview questions with answers, and a practice use case. Sections 14 and 15 are extras: Next.js versions and newest features, and Go in Next.js.
 
 ## Where to start
 
@@ -60,6 +60,7 @@ One note for each of the 92 lectures in the [Codevolution playlist](https://www.
 | 12 | [Authentication with Clerk](12-authentication-with-clerk/README.md) | 83–91 |
 | 13 | [Deployment](13-deployment/README.md) | 92 |
 | 14 | [Next.js versions and features](14-nextjs-versions/README.md) | 93–100 (extra) |
+| 15 | [Go in Next.js](15-go-in-nextjs/README.md) | 101–105 (extra) |
 
 ## If you install Next.js 16
 

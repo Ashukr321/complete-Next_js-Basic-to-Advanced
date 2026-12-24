@@ -22,7 +22,7 @@ The path from version 12 to today, so you know which feature belongs to which re
 | 15.5 | Aug 2025 | Node.js middleware stable, typed routes stable |
 | 16 | Oct 2025 | Turbopack default, Cache Components, `proxy.ts` |
 | 16.3 | Aug 2026 | `retry()` in `error.tsx`, Instant Navigations |
-| 16.5 | Dec 2026 | Faster Turbopack builds, `next build --analyze` |
+| 16.5 | Dec 2026 | Faster Turbopack builds, `next build --analyze`, [Go support](../15-go-in-nextjs/README.md) (experimental) |
 
 **How support works**
 

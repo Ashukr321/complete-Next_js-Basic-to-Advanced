@@ -28,6 +28,7 @@ Next.js 15 study notes, from the first page to deployment, with a website to rea
 | 12 | [Authentication with Clerk](notes/12-authentication-with-clerk/README.md) | 83–91 |
 | 13 | [Deployment](notes/13-deployment/README.md) | 92 |
 | 14 | [Next.js versions and features](notes/14-nextjs-versions/README.md) | 93–100 (extra) |
+| 15 | [Go in Next.js](notes/15-go-in-nextjs/README.md) | 101–105 (extra) |
 
 ## Run the website 🧑‍💻
 
@@ -46,7 +47,7 @@ Open http://localhost:3000. The site has search, dark and light themes, and page
 
 | Path | What it holds |
 |---|---|
-| [`notes/`](notes/README.md) | 100 notes in 14 numbered folders, each folder with its own index |
+| [`notes/`](notes/README.md) | 105 notes in 15 numbered folders, each folder with its own index |
 | [`notes/diagrams/`](notes/diagrams) | Light and dark SVG of each diagram, and Archify's licence files |
 | [`diagrams/`](diagrams) | Text source of 10 flow diagrams and the mind map |
 | [`diagrams/build.mjs`](diagrams/build.mjs) | Turns those sources into the SVGs |
@@ -61,7 +62,7 @@ Open http://localhost:3000. The site has search, dark and light themes, and page
 
 | Change | Files or folders | Details |
 |---|---|---|
-| Added | `notes/` | Notes for all 92 lectures, plus section 14 on Next.js versions |
+| Added | `notes/` | Notes for all 92 lectures, plus section 14 on Next.js versions and section 15 on Go in Next.js |
 | Added | `website/` | Next.js 16 site with search, themes, offline support and page zoom |
 | Added | `diagrams/`, `notes/diagrams/` | Flow diagrams and a clickable mind map |
 | Updated | `README.md` | Rewritten for the new structure |
